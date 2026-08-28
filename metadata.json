@@ -1,0 +1,6 @@
+{
+  "name": "2. Sınıf Geometrik Şekiller",
+  "description": "İlkokul 2. sınıf düzeyinde kenar, köşe, günlük hayat nesneleri ve eğlenceli sınıf içi interaktif oyunlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
